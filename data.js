@@ -1,5 +1,5 @@
 window.GOOG_DATA={
-  "lastUpdated": "23 Dec 2026, 7:58 AM SGT",
+  "lastUpdated": "26 Dec 2026, 8:00 AM SGT",
   "lawmakers": {
     "asof": "3 Nov 2026 SGT (latest filing 27 Oct 2026)",
     "cur": "Jul–Oct 2026 trades",
@@ -678,15 +678,15 @@ window.GOOG_DATA={
       ]
     ]
   },
-  "asof": "Scan 23 Dec 2026 (7:58 AM SGT). Prices: Tue 22 Dec close GOOG $286.02, +0.05% (+$0.15); GOOGL $289.92, −0.08% (−$0.24) (CNBC; stockanalysis agrees). Day range GOOG $282.56–$286.32 / GOOGL $286.72–$290.17 (CNBC). GOOG rebounded ~10.5% from its 15 Dec close ($258.92) and 16 Dec 52-week intraday low ($255.83; GOOGL 52-week low $259.00 on 16 Dec) following SemiAnalysis's TPU7x benchmark and the Gemini Helium launch. After-hours (22 Dec, ~6:50pm ET): GOOG $287.43 (+0.49% CNBC; $287.47 +0.51% stockanalysis), GOOGL $291.53 (+0.56% CNBC). Market (22 Dec): S&P 500 −0.42% to 7,318.07, Nasdaq −1.08% to 24,745.98, Dow −0.04% to 49,781.23. Financials: through Q3 2026 (10-Q filed 29 Oct 2026). CapEx: no change in management guidance — FY2026 $195–205bn (reaffirmed 28 Oct); FY2027 to increase significantly, details promised on Q4 call (early 2027). SEC: 13 routine Form 4s filed 16–17 Dec for 14 Dec dividend-equivalent GSU accruals (Pichai, Ashkenazi, Porat, Schindler, Walker, Saraci, directors) plus Ruth Porat Class C gift transfers (no open-market buys/sales); no new 8-K, 10-Q, Form 144, 13F or 424B since 2 Dec (EDGAR refreshed 23 Dec 2026 SGT). Analysts (16–21 Dec; stockanalysis): Bank of America Securities (Justin Post) Buy $380 maintained (16 Dec); Monness (Brian White) Hold maintained, PT n/a (21 Dec). S&P Global consensus (stockanalysis GOOG forecast, checked 23 Dec SGT): mean PT $391.76 (was $392.34), median $388.50 (was $387), low $300, high $500; 61 analysts, 43/11/7/0 unchanged. FY2026 revenue $499.61bn (was $499.62bn) / EPS $12.87 (unchanged); FY2027 revenue $638.94bn (was $638.31bn) / EPS $15.47 (was $15.41). Valuation (stockanalysis GOOG statistics on 22 Dec close): fwd P/E 20.75 (was 18.83), P/E 14.96 (was 13.54), EV/EBITDA 18.58 (was 16.77), P/FCF 179.43 (was 162.44), market cap $3.55tn (was $3.21tn), EV $3.45tn (was $3.11tn). AI/product: Gemini Helium (18 Dec; replaces Gemini 4 Hydrogen, >40% fewer output tokens, up to 30% lower live coding cost, same API pricing), Gemini Live 1 & Live Duplex 1 (16 Dec), Gemini Titanium for cyber defense (17 Dec), Lyria 4 & EmbeddingGemma for BioMedicine. Compute/TPU: SemiAnalysis (16 Dec) found TPU7x on SGLang beat Nvidia GB300 NVL72 by up to 3.24x tokens/$ at FP8 (GB300 still up to 2.2x at FP4); Financial Times (18 Dec) reported Sergey Brin is directly allocating Google's AI chips/TPUs across teams. Legal: Google agreed to pay $1bn and let K-12 schools opt out of AI Mode in Search in an FTC children's privacy settlement (16 Dec); in US v. Google Search remedies, Judge Amit Mehta ruled at the 21 Dec status conference that his 5-year search-syndication order covers generative AI rivals that present summaries (pricing and contract terms still disputed). Waymo (22 Dec 2026 Year in Review): fleet >7,000 robotaxis, >925,000 weekly rides, >7M weekly miles, >420M cumulative fully autonomous miles (>half in 2026), 15 US cities (tripled from 5), >1,200 sq mi added; Co-CEO Tekedra Mawakana keynotes CES on 5 Jan 2027. YouTube: 29 new official channel RSS uploads added (Google, Google DeepMind, Google Cloud Tech, Google for Developers); 177 videos in 45-day window. Not refreshed: X feed, QuiverQuant lawmakers.",
+  "asof": "Scan 26 Dec 2026 (8:00 AM SGT). Prices: Thu 24 Dec close (early close, 1:00 PM ET) GOOG $289.20, +1.30% (+$3.70); GOOGL $292.91, +1.21% (+$3.49) (CNBC; stockanalysis agrees). Day range GOOG $286.97–$289.39 / GOOGL $290.90–$293.52 (CNBC; stockanalysis agrees). Wed 23 Dec context: GOOG −0.18% to $285.50 (range $283.08–$286.50), GOOGL −0.17% to $289.42 (range $286.89–$290.25) (stockanalysis), lagging a rising market (S&P 500 +0.8%, Nasdaq +1.1%; AP). On 24 Dec Alphabet rose with megacaps as the S&P 500 gained 0.71% to 7,431.10, Nasdaq 0.63% to 25,187.15 and Dow 0.86% to 50,538.62 (Reuters via ndaq.com). GOOG is up ~1.1% from the 22 Dec close ($286.02) and ~13.0% above its 16 Dec 52-week intraday low ($255.83). After-hours (24 Dec, 4:59 PM ET): GOOG $287.81 (−0.48%), GOOGL $291.73 (−0.40%) (CNBC; stockanalysis agrees). 52-week range GOOG $255.83 (16 Dec 2026)–$404.47 (18 May 2026); GOOGL $259.00–$408.61 (CNBC). Financials: through Q3 2026 (10-Q filed 29 Oct 2026). CapEx: no change in management guidance — FY2026 $195–205bn (reaffirmed 28 Oct); FY2027 to increase significantly, details promised on Q4 call (early 2027). SEC: no new filings since 17 Dec — no 8-K, 10-Q, Form 4, Form 144, 13F or 424B filed 18–26 Dec (EDGAR submissions checked 26 Dec 2026 SGT). Analysts: Yorkville Ives & Co (Dan Ives) reiterated Outperform/Buy and $400 on 24 Dec, calling Google's TPUs 'merchant silicon' as they are sold into customer and partner data centres (TipRanks via stockanalysis GOOGL ratings; GuruFocus); Citi (Ronald Josey) reiterated Buy and $375 on 22 Dec (TipRanks via stockanalysis). Truist (Youssef Squali) said on CNBC (24 Dec) he expects Search growth to dip in Q1–Q2 2027 and reaccelerate in the second half, with TPU sales to outside customers surging (no rating/PT change reported). S&P Global consensus (stockanalysis GOOG forecast, checked 26 Dec SGT): mean PT $391.76, median $388.50, low $300, high $500; 61 analysts, 43/11/7/0 — all unchanged. FY2026 revenue $499.61bn / EPS $12.87; FY2027 revenue $638.94bn / EPS $15.47 — unchanged. Valuation (stockanalysis GOOG statistics on 24 Dec close): fwd P/E 20.53 (was 20.75), P/E 15.12 (was 14.96), EV/EBITDA 18.78 (was 18.58), P/FCF 181.31 (was 179.43), market cap $3.58tn (was $3.55tn), EV $3.48tn (was $3.45tn). AI/product: Google Home's Ask Home chatbot gained general-knowledge answers plus calendar, notes and reminders (The Verge, 24 Dec); Google DeepMind's MultiVerse benchmark found even top AI agents fail nearly a third of everyday multi-service tasks (The Decoder, 25 Dec). Waymo: CPUC staff proposed a $2.5m penalty (22 Dec) for 387 alleged violations of rules barring unaccompanied minors (Aug 2023–Jul 2025); Waymo disputes it and will seek a hearing (KQED, 23 Dec); proposal goes to the CPUC's 4 Feb 2027 voting meeting. Legal: a Washington parent filed Smith v. Google (W.D. Wash., 18 Dec; reported 23–24 Dec), a proposed class action alleging Google collected students' data via Gemini and school products without parental consent, days after the $1bn FTC settlement; a Minnesota companion case was also filed. YouTube: 13 new uploads added (official Google channels 23–25 Dec plus two Sources Podcast clips of CEO Sundar Pichai); 2 videos from 9 Nov aged out of the 45-day window; 188 videos. Not refreshed: X feed, QuiverQuant lawmakers.",
   "close": {
-    "px": 286.02,
-    "chg": 0.05,
-    "date": "22 Dec 2026",
+    "px": 289.2,
+    "chg": 1.3,
+    "date": "24 Dec 2026",
     "lo": 255.83,
     "hi": 404.47,
-    "googl": 289.92,
-    "googlChg": -0.08,
+    "googl": 292.91,
+    "googlChg": 1.21,
     "src": "https://www.cnbc.com/quotes/GOOG"
   },
   "Q": [
@@ -845,6 +845,18 @@ window.GOOG_DATA={
     ]
   ],
   "analysts": [
+    [
+      "Yorkville Ives & Co",
+      "Outperform/Buy (reiterated; analyst Dan Ives; says Google's TPUs are becoming 'merchant silicon' sold into customer and partner data centres; cloud and AI chips seen driving 2027 growth, while 'Search is the test and capex is the cost')",
+      "$400 (maintained)",
+      "24 Dec"
+    ],
+    [
+      "Citi",
+      "Buy (reiterated; analyst Ronald Josey; TipRanks via stockanalysis GOOGL ratings)",
+      "$375 (maintained)",
+      "22 Dec"
+    ],
     [
       "Monness",
       "Hold (maintained; analyst Brian White)",
@@ -1597,6 +1609,48 @@ window.GOOG_DATA={
     ]
   ],
   "roll": [
+    [
+      "24 Dec 2026",
+      "Stock",
+      "GOOG +1.30% to $289.20, GOOGL +1.21% to $292.91 in the Christmas Eve early-close session (1:00 PM ET); day range GOOG $286.97–$289.39; after-hours GOOG $287.81 (−0.48%), GOOGL $291.73 (−0.40%). S&P 500 +0.71%, Nasdaq +0.63%, Dow +0.86%.",
+      "https://www.cnbc.com/quotes/GOOG",
+      "CNBC; stockanalysis"
+    ],
+    [
+      "24 Dec 2026",
+      "Analysts",
+      "Yorkville Ives & Co (Dan Ives) reiterated Outperform/Buy and a $400 target, highlighting Google selling TPU systems into customer and partner data centres ('merchant silicon') and cloud/AI chips as 2027 growth drivers. Truist (Youssef Squali) said on CNBC he expects Search growth to dip in Q1–Q2 2027 before reaccelerating in the second half, with TPU sales surging.",
+      "https://stockanalysis.com/stocks/googl/ratings/",
+      "TipRanks via stockanalysis; GuruFocus; CNBC"
+    ],
+    [
+      "24 Dec 2026",
+      "Legal / Gemini in schools",
+      "Smith v. Google (W.D. Wash., filed 18 Dec by a Pierce County parent; reported 23–24 Dec): proposed class action alleging Google collected and profited from students' personal data through Gemini and school products without parental consent; seeks damages and deletion of data and models trained on it. A Minnesota companion case was also filed. Came two days after the $1bn FTC settlement.",
+      "https://www.seattletimes.com/business/technology/wa-parent-sues-google-over-gemini-ai-chatbot-collecting-student-data/",
+      "The Seattle Times; PPC Land"
+    ],
+    [
+      "23 Dec 2026",
+      "Stock",
+      "GOOG −0.18% to $285.50, GOOGL −0.17% to $289.42 (day range GOOG $283.08–$286.50), giving back part of the post-Gemini Helium rebound while the S&P 500 rose 0.8% and Nasdaq 1.1%.",
+      "https://stockanalysis.com/stocks/goog/history/",
+      "stockanalysis; AP"
+    ],
+    [
+      "23 Dec 2026",
+      "Waymo",
+      "Waymo said it disputes and will seek a hearing on the CPUC staff's proposed $2.5m penalty (issued 22 Dec) for 387 alleged violations of California rules barring unaccompanied minors in driverless cars (Aug 2023–Jul 2025); calls it an 'infeasible standard unsupported by the Commission's own rules'. Proposal is on the CPUC's 4 Feb 2027 voting meeting agenda.",
+      "https://www.kqed.org/news/12115616/waymo-to-fight-2-5-million-fine-for-allegedly-transporting-unaccompanied-minors",
+      "KQED; CPUC"
+    ],
+    [
+      "22 Dec 2026",
+      "Analysts",
+      "Citi (Ronald Josey) reiterated Buy with a $375 target (TipRanks via stockanalysis GOOGL ratings).",
+      "https://stockanalysis.com/stocks/googl/ratings/",
+      "TipRanks via stockanalysis"
+    ],
     [
       "22 Dec 2026",
       "Stock",
@@ -4451,6 +4505,12 @@ window.GOOG_DATA={
       "url": "https://stockanalysis.com/stocks/goog/statistics/"
     },
     {
+      "date": "2027-02-04",
+      "headline": "CPUC voting meeting: proposed $2.5m penalty on Waymo over unaccompanied minors' rides",
+      "detail": "Waymo has 30 days from the 22 Dec proposal to pay or request a hearing; Waymo says it will seek a hearing (KQED, 23 Dec)",
+      "url": "https://www.cpuc.ca.gov/news-and-updates/all-news/cpuc-staff-issue-proposal-penalizing-waymo-millions-for-violations"
+    },
+    {
       "date": "2027-03-03",
       "headline": "UK CMA Publisher Conduct Requirement: page-level control for publishers to withhold content from Google's search AI features comes into force",
       "detail": "Paragraph 4.b, nine months after the 3 Jun 2026 notice; directory-level controls applied from 3 Dec 2026",
@@ -4470,6 +4530,30 @@ window.GOOG_DATA={
     }
   ],
   "whatsNewThisWeek": [
+    {
+      "date": "2026-12-24",
+      "headline": "GOOG +1.30% to $289.20 and GOOGL +1.21% to $292.91 in the Christmas Eve early close",
+      "detail": "Day range GOOG $286.97–$289.39; after-hours GOOG $287.81 (−0.48%). GOOG is ~13% above its 16 Dec 52-week intraday low ($255.83). Wed 23 Dec: GOOG −0.18% to $285.50, GOOGL −0.17% to $289.42. Markets closed Fri 25 Dec; next session Mon 28 Dec.",
+      "url": "https://www.cnbc.com/quotes/GOOG"
+    },
+    {
+      "date": "2026-12-24",
+      "headline": "Dan Ives (Yorkville Ives) reiterates Outperform and $400 target as Google turns TPUs into 'merchant silicon'",
+      "detail": "Ives sees cloud and external TPU sales driving 2027 growth while Search monetisation is 'the test' and capex 'the cost'. S&P Global consensus unchanged: mean PT $391.76, median $388.50, 61 analysts (43/11/7/0).",
+      "url": "https://www.gurufocus.com/news/9270585/dan-ives-sees-38-upside-for-alphabet-stock-on-ai-chip-growth"
+    },
+    {
+      "date": "2026-12-24",
+      "headline": "Washington parent sues Google over student data collected via Gemini and school products",
+      "detail": "Smith v. Google (W.D. Wash., filed 18 Dec; reported 23–24 Dec) is a proposed class action seeking damages and deletion of student data and models trained on it; a Minnesota companion case followed. Filed two days after Google's $1bn FTC children's privacy settlement.",
+      "url": "https://www.seattletimes.com/business/technology/wa-parent-sues-google-over-gemini-ai-chatbot-collecting-student-data/"
+    },
+    {
+      "date": "2026-12-23",
+      "headline": "Waymo to fight CPUC staff's proposed $2.5m penalty over unaccompanied minors' rides",
+      "detail": "CPUC staff (22 Dec) alleged 387 violations between Aug 2023 and Jul 2025; Waymo calls the proposed order an 'infeasible standard unsupported by the Commission's own rules' and will seek a hearing. Commissioners could vote on 4 Feb 2027.",
+      "url": "https://www.kqed.org/news/12115616/waymo-to-fight-2-5-million-fine-for-allegedly-transporting-unaccompanied-minors"
+    },
     {
       "date": "2026-12-22",
       "headline": "GOOG +0.05% to $286.02, holding a ~10.5% rebound from last week's 52-week low",
@@ -4493,36 +4577,6 @@ window.GOOG_DATA={
       "headline": "Monness maintains Hold (PT n/a); BofA maintained Buy ($380) on 16 Dec",
       "detail": "S&P Global consensus (61 analysts, 43/11/7/0 unchanged) stands at $391.76 mean PT (median $388.50), with FY2027 consensus rising to $638.94bn revenue / $15.47 EPS.",
       "url": "https://stockanalysis.com/stocks/goog/forecast/"
-    },
-    {
-      "date": "2026-12-18",
-      "headline": "Google launches Gemini Helium, cutting output tokens >40% and coding costs up to 30%",
-      "detail": "Replaces Gemini 4 Hydrogen across the Gemini API, AI Studio, Gemini app, Search and Workspace at unchanged API pricing, targeting fast, high-volume multi-step workloads.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
-    },
-    {
-      "date": "2026-12-18",
-      "headline": "FT: Sergey Brin is directly allocating Google's TPU and AI compute to teams",
-      "detail": "Financial Times reports co-founder Sergey Brin (holding no executive title) now decides which internal Google teams receive AI chips, with some teams approaching him directly rather than CEO Sundar Pichai.",
-      "url": "https://theinference.org/article/google-teams-ask-co-founder-sergey-brin-for-chips-bypassing-ceo-sundar-pichai"
-    },
-    {
-      "date": "2026-12-17",
-      "headline": "DeepMind launches Gemini Titanium cyber-defense model, Live 1 / Duplex 1 and Lyria 4",
-      "detail": "Gemini Titanium targets frontier defensive cybersecurity; Gemini Live 1 and full-duplex Live Duplex 1 (16 Dec) bring real-time audio-visual dialogue in 70+ languages; Lyria 4 music model and EmbeddingGemma for BioMedicine also released.",
-      "url": "https://llmmodels.org/news/2026-12-17/"
-    },
-    {
-      "date": "2026-12-16",
-      "headline": "Google agrees to $1bn FTC settlement and K-12 school opt-out from Search AI Mode",
-      "detail": "Largest US children's privacy (COPPA) settlement to date; K-12 school administrators globally will be able to choose a version of Google Search without generative AI.",
-      "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools"
-    },
-    {
-      "date": "2026-12-16",
-      "headline": "SemiAnalysis: Google TPU7x beats Nvidia GB300 by up to 3.24x tokens/$ at FP8",
-      "detail": "Benchmark on GLM-5.3 Flash (SGLang) highlights Alphabet's internal silicon cost advantage; when GB300 runs FP4, Nvidia still leads TPU7x FP8 by up to 2.2x.",
-      "url": "https://www.tikr.com/blog/googles-tpu-beats-nvidias-gb300-by-up-to-3-24x-the-tokens-per-dollar-per-semianalysis-good-news-for-alphabet-and-broadcom"
     }
   ]
 };

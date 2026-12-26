@@ -562,7 +562,7 @@ Object.assign(window.GOOG_DATA,{
       "Gemini in schools: parents' suit (federal court, Texas), FTC scrutiny and House Democrats' DOJ/FTC letter",
       "Parents of students; FTC; ~40 House Democrats",
       "Parents allege Google's classroom-product policies force students to use Gemini (turned on across schools in August without notice) and harm critical thinking; ask the court to remove Gemini from school products or give parents control. No damages sought. FTC nominee Chris Mufarrige implied at his 1 Dec Senate hearing that the FTC is examining Google's non-optional AI features in search used in schools (possible COPPA issues); declined to detail any investigation.",
-      "Suit filed 1 Dec 2026; Google says it will review the claims. 1 Dec: ~40 House Democrats (led by Reps. Casar, Balint, Jayapal) asked DOJ and the FTC to investigate whether Google is using its search monopoly to entrench its AI products in schools, and wrote to Pichai.",
+      "Suit filed 1 Dec 2026; Google says it will review the claims. 1 Dec: ~40 House Democrats (led by Reps. Casar, Balint, Jayapal) asked DOJ and the FTC to investigate whether Google is using its search monopoly to entrench its AI products in schools, and wrote to Pichai. 18 Dec 2026: a Washington parent filed Smith v. Google LLC (W.D. Wash. No. 2:26-cv-05124), a proposed class action seeking damages and deletion of student data and models trained on it over Gemini and school products; a Minnesota companion case was also filed (PPC Land, 20 Dec; The Seattle Times, 24 Dec).",
       "https://www.streetinsider.com/Reuters/Parents+sue+Google+to+bar+Gemini+AI+tools+from+classrooms/27422823.html"
     ],
     [
@@ -769,6 +769,12 @@ Object.assign(window.GOOG_DATA,{
         "−$2.0bn (Q3 2026; revenue $372M)",
         "Q3 2026 release",
         "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm"
+      ],
+      [
+        "California minors penalty (CPUC)",
+        "CPUC staff proposed a $2.5m penalty (22 Dec 2026) for 387 alleged violations of rules barring unaccompanied minors in driverless cars (355 trips via accounts opened by minors, 32 accounts; Aug 2023–Jul 2025), plus corrective policies and three years of compliance reports. Waymo disputes it and will seek a hearing; proposal on the CPUC's 4 Feb 2027 voting meeting agenda.",
+        "CPUC, 22 Dec 2026; KQED, 23 Dec 2026",
+        "https://www.cpuc.ca.gov/news-and-updates/all-news/cpuc-staff-issue-proposal-penalizing-waymo-millions-for-violations"
       ]
     ],
     "rides": [
@@ -876,26 +882,26 @@ Object.assign(window.GOOG_DATA,{
     "s": 0,
     "mean": 391.76,
     "src": "https://stockanalysis.com/stocks/goog/forecast/",
-    "asof": "Dec 2026 (S&P Global, 61 analysts, 43/11/7/0 unchanged; mean $391.76 (was $392.34) / low $300 / median $388.50 (was $387) / high $500 on the GOOG forecast page checked 23 Dec 2026 SGT)",
+    "asof": "Dec 2026 (S&P Global, 61 analysts, 43/11/7/0 unchanged; mean $391.76 / low $300 / median $388.50 / high $500 on the GOOG forecast page checked 26 Dec 2026 SGT; unchanged from 23 Dec)",
     "range": [
       [
         "High",
-        "$500 (+74.8%)"
+        "$500 (+72.9%)"
       ],
       [
         "Mean",
-        "$391.76 (+37.0%)"
+        "$391.76 (+35.5%)"
       ],
       [
         "Median",
-        "$388.50 (+35.8%)"
+        "$388.50 (+34.3%)"
       ],
       [
         "Low",
-        "$300 (+4.9%)"
+        "$300 (+3.7%)"
       ]
     ],
-    "rangeAsof": "checked 23 Dec 2026; upside vs GOOG $286.02 (22 Dec close)"
+    "rangeAsof": "checked 26 Dec 2026; upside vs GOOG $289.20 (24 Dec close)"
   },
   "est": [
     [
@@ -943,7 +949,7 @@ Object.assign(window.GOOG_DATA,{
     [
       "FY2026 revenue / EPS (consensus)",
       "$499.61bn (+24.02% y/y; was $499.62bn) / EPS $12.87 (+19.05% y/y; non-GAAP adjusted per page). EPS basis/sample has shifted historically (equity-stake gains/losses distort EPS)",
-      "S&P Global via stockanalysis (GOOG), checked 23 Dec 2026 SGT (revenue $499.61bn from $499.62bn; EPS $12.87 unchanged)",
+      "S&P Global via stockanalysis (GOOG), checked 26 Dec 2026 SGT; unchanged from 23 Dec)",
       "https://stockanalysis.com/stocks/goog/forecast/"
     ],
     [
@@ -961,7 +967,7 @@ Object.assign(window.GOOG_DATA,{
     [
       "FY2027 revenue / EPS (consensus)",
       "$638.94bn (+27.89% y/y; was $638.31bn) / $15.47 (+20.18% y/y; was $15.41) (summary figures; detailed FY2027 table paywalled).",
-      "S&P Global via stockanalysis (GOOG), checked 23 Dec 2026 SGT (revenue $638.94bn from $638.31bn; EPS $15.47 from $15.41)",
+      "S&P Global via stockanalysis (GOOG), checked 26 Dec 2026 SGT; unchanged from 23 Dec)",
       "https://stockanalysis.com/stocks/goog/forecast/"
     ],
     [
@@ -1173,21 +1179,28 @@ Object.assign(window.GOOG_DATA,{
       "Ad-tech final judgment entry (E.D. Va.)",
       "Pending",
       "https://storage.courtlistener.com/recap/gov.uscourts.vaed.533508/gov.uscourts.vaed.533508.1861.1.pdf"
+    ],
+    [
+      "4 Feb 2027",
+      "",
+      "CPUC voting meeting: proposed $2.5m penalty on Waymo over unaccompanied minors' rides",
+      "Scheduled (CPUC, 22 Dec 2026); Waymo says it will seek a hearing",
+      "https://www.cpuc.ca.gov/news-and-updates/all-news/cpuc-staff-issue-proposal-penalizing-waymo-millions-for-violations"
     ]
   ],
   "val": {
-    "mcap": 3550000000000,
-    "ev": 3450000000000,
-    "px0": 286.02,
+    "mcap": 3580000000000,
+    "ev": 3480000000000,
+    "px0": 289.2,
     "ttmFcf": null,
     "netcash": 114770000000,
-    "fpe": "20.75",
-    "pe": "14.96",
-    "evebitda": "18.58",
-    "pfcf": "179.43",
+    "fpe": "20.53",
+    "pe": "15.12",
+    "evebitda": "18.78",
+    "pfcf": "181.31",
     "netLbl": "Net cash (30 Sep 2026, S&P Global)",
     "netTxt": "$114.8bn ($265.1bn cash & securities − $150.3bn debt; after the €6.0bn notes settled 5 Nov and HKD/SGD bonds settled 19 Nov (C$6.0bn notes priced 19 Nov, settled 24 Nov per 8-K; final 424B2 filed 23 Nov), gross debt higher — net figure above is 30 Sep 10-Q basis)",
-    "asof": "S&P Global via stockanalysis (GOOG) statistics, checked 23 Dec 2026 SGT on the 22 Dec close $286.02 (fwd P/E 20.75, was 18.83; P/E 14.96, was 13.54; market cap $3.55tn, EV $3.45tn; EV/EBITDA 18.58, was 16.77; P/FCF 179.43, was 162.44)",
+    "asof": "S&P Global via stockanalysis (GOOG) statistics, checked 26 Dec 2026 SGT on the 24 Dec close $289.20 (fwd P/E 20.53, was 20.75; P/E 15.12, was 14.96; market cap $3.58tn, was $3.55tn; EV $3.48tn, was $3.45tn; EV/EBITDA 18.78, was 18.58; P/FCF 181.31, was 179.43)",
     "src": "https://stockanalysis.com/stocks/goog/statistics/"
   }
 });
