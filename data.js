@@ -1,5 +1,5 @@
 window.GOOG_DATA={
-  "lastUpdated": "26 Dec 2026, 8:00 AM SGT",
+  "lastUpdated": "30 Dec 2026, 7:59 AM SGT",
   "lawmakers": {
     "asof": "3 Nov 2026 SGT (latest filing 27 Oct 2026)",
     "cur": "Jul–Oct 2026 trades",
@@ -678,15 +678,15 @@ window.GOOG_DATA={
       ]
     ]
   },
-  "asof": "Scan 26 Dec 2026 (8:00 AM SGT). Prices: Thu 24 Dec close (early close, 1:00 PM ET) GOOG $289.20, +1.30% (+$3.70); GOOGL $292.91, +1.21% (+$3.49) (CNBC; stockanalysis agrees). Day range GOOG $286.97–$289.39 / GOOGL $290.90–$293.52 (CNBC; stockanalysis agrees). Wed 23 Dec context: GOOG −0.18% to $285.50 (range $283.08–$286.50), GOOGL −0.17% to $289.42 (range $286.89–$290.25) (stockanalysis), lagging a rising market (S&P 500 +0.8%, Nasdaq +1.1%; AP). On 24 Dec Alphabet rose with megacaps as the S&P 500 gained 0.71% to 7,431.10, Nasdaq 0.63% to 25,187.15 and Dow 0.86% to 50,538.62 (Reuters via ndaq.com). GOOG is up ~1.1% from the 22 Dec close ($286.02) and ~13.0% above its 16 Dec 52-week intraday low ($255.83). After-hours (24 Dec, 4:59 PM ET): GOOG $287.81 (−0.48%), GOOGL $291.73 (−0.40%) (CNBC; stockanalysis agrees). 52-week range GOOG $255.83 (16 Dec 2026)–$404.47 (18 May 2026); GOOGL $259.00–$408.61 (CNBC). Financials: through Q3 2026 (10-Q filed 29 Oct 2026). CapEx: no change in management guidance — FY2026 $195–205bn (reaffirmed 28 Oct); FY2027 to increase significantly, details promised on Q4 call (early 2027). SEC: no new filings since 17 Dec — no 8-K, 10-Q, Form 4, Form 144, 13F or 424B filed 18–26 Dec (EDGAR submissions checked 26 Dec 2026 SGT). Analysts: Yorkville Ives & Co (Dan Ives) reiterated Outperform/Buy and $400 on 24 Dec, calling Google's TPUs 'merchant silicon' as they are sold into customer and partner data centres (TipRanks via stockanalysis GOOGL ratings; GuruFocus); Citi (Ronald Josey) reiterated Buy and $375 on 22 Dec (TipRanks via stockanalysis). Truist (Youssef Squali) said on CNBC (24 Dec) he expects Search growth to dip in Q1–Q2 2027 and reaccelerate in the second half, with TPU sales to outside customers surging (no rating/PT change reported). S&P Global consensus (stockanalysis GOOG forecast, checked 26 Dec SGT): mean PT $391.76, median $388.50, low $300, high $500; 61 analysts, 43/11/7/0 — all unchanged. FY2026 revenue $499.61bn / EPS $12.87; FY2027 revenue $638.94bn / EPS $15.47 — unchanged. Valuation (stockanalysis GOOG statistics on 24 Dec close): fwd P/E 20.53 (was 20.75), P/E 15.12 (was 14.96), EV/EBITDA 18.78 (was 18.58), P/FCF 181.31 (was 179.43), market cap $3.58tn (was $3.55tn), EV $3.48tn (was $3.45tn). AI/product: Google Home's Ask Home chatbot gained general-knowledge answers plus calendar, notes and reminders (The Verge, 24 Dec); Google DeepMind's MultiVerse benchmark found even top AI agents fail nearly a third of everyday multi-service tasks (The Decoder, 25 Dec). Waymo: CPUC staff proposed a $2.5m penalty (22 Dec) for 387 alleged violations of rules barring unaccompanied minors (Aug 2023–Jul 2025); Waymo disputes it and will seek a hearing (KQED, 23 Dec); proposal goes to the CPUC's 4 Feb 2027 voting meeting. Legal: a Washington parent filed Smith v. Google (W.D. Wash., 18 Dec; reported 23–24 Dec), a proposed class action alleging Google collected students' data via Gemini and school products without parental consent, days after the $1bn FTC settlement; a Minnesota companion case was also filed. YouTube: 13 new uploads added (official Google channels 23–25 Dec plus two Sources Podcast clips of CEO Sundar Pichai); 2 videos from 9 Nov aged out of the 45-day window; 188 videos. Not refreshed: X feed, QuiverQuant lawmakers.",
+  "asof": "Scan 30 Dec 2026 (7:59 AM SGT). Prices: Tue 29 Dec close GOOG $281.75, −1.40% (−$4.01); GOOGL $285.55, −1.59% (−$4.61) (CNBC; stockanalysis agrees). Day range GOOG $280.74–$286.20 / GOOGL $284.55–$290.40 (CNBC; stockanalysis agrees). On 29 Dec Alphabet fell after disclosing a cyber intrusion into a Gemini testing environment; S&P 500 −0.34% to 7,393.40, Nasdaq −0.62% to 24,936.33, Dow −0.05% to 50,455.94 (CNBC). Mon 28 Dec: GOOG −1.19% to $285.76 (range $283.04–$287.00), GOOGL −0.94% to $290.16 (range $287.11–$291.13) (stockanalysis); the S&P 500 closed at 7,418.97, Nasdaq at 25,090.63 and Dow at 50,481.92 (CNBC), as US strikes on Cuba heightened geopolitical uncertainty (Reuters via CNA). No US session on Sat 26 Dec or Sun 27 Dec. GOOG is down 2.58% from the 24 Dec close ($289.20; GOOGL −2.51% from $292.91) and ~10.1% above its 16 Dec 52-week intraday low ($255.83). After-hours (29 Dec): GOOG $280.33 (−0.50%, 6:55 PM ET), GOOGL $284.00 (−0.54%, 6:54 PM ET) (CNBC); stockanalysis showed GOOG $280.13 (−0.57%) and GOOGL $283.90 (−0.58%) at 6:53 PM ET. 52-week range GOOG $255.83 (16 Dec 2026)–$404.47 (18 May 2026); GOOGL $259.00–$408.61 (CNBC). Financials: through Q3 2026 (10-Q filed 29 Oct 2026). CapEx: no change in management guidance — FY2026 $195–205bn (reaffirmed 28 Oct); FY2027 to increase significantly, details promised on Q4 call (early 2027). SEC: new 8-K filed 29 Dec 2026, Item 1.05 (material cybersecurity incident), on the 24–25 Dec intrusion; no new 10-Q, Form 4, Form 144, 13F or 424B filed 26–30 Dec; last insider Form 4 filed 17 Dec (EDGAR submissions and browse feed checked 30 Dec 2026 SGT). Analysts: no new individual analyst actions after 24 Dec on TipRanks via stockanalysis GOOGL ratings (checked 30 Dec). S&P Global consensus (stockanalysis GOOG forecast, checked 30 Dec SGT): mean PT $393.44 (was $391.76), median $390 (was $388.50), low $300, high $500; 61 analysts, 43/11/7/0 — ratings unchanged. FY2026 revenue $499.61bn / EPS $12.87; FY2027 revenue $638.94bn / EPS $15.47 — unchanged. Valuation (stockanalysis GOOG statistics on 29 Dec close): fwd P/E 20.44 (was 20.53), P/E 14.73 (was 15.12), EV/EBITDA 18.29 (was 18.78), P/FCF 176.70 (was 181.31), market cap $3.49tn (was $3.58tn), EV $3.39tn (was $3.48tn). AI/product: Google DeepMind began rolling out cryptanalysis safeguards on Gemini Carbon and Neon (27 Dec); Walmart began rolling out Google Pay for online and in-app purchases (reported 27 Dec). Compute: Utah Inland Port Authority approved a 73-year tax incentive deal worth up to $6.1bn for up to 14 Google data centres near Milford (28 Dec); the New Mexico Supreme Court halted key financial transactions for Google's proposed Lea County data centre (reported 28–29 Dec). Waymo: PennDOT gave its first driverless approval to Waymo for select municipalities in four counties (28 Dec); commercial rides still need further approvals. Waymo paused Bay Area service on 29 Dec due to storms, expecting to resume 1 Jan 2027. Legal: Türkiye's competition chief said Google faces six antitrust investigations (29 Dec); House Energy and Commerce Democrats set a 9 Feb 2027 AI hearing including Pichai (29 Dec); a previously unrecorded 23 Dec US v. Google minute order set January 2027 syndication deadlines and a 21 Jan 2027 hearing. YouTube: 12 new uploads added (official Google channels 26–29 Dec, Bloomberg clips and a Sources Podcast clip of CEO Sundar Pichai); 3 videos from 11–13 Nov aged out of the 45-day window; 197 videos. Not refreshed: X feed, QuiverQuant lawmakers.",
   "close": {
-    "px": 289.2,
-    "chg": 1.3,
-    "date": "24 Dec 2026",
+    "px": 281.75,
+    "chg": -1.4,
+    "date": "29 Dec 2026",
     "lo": 255.83,
     "hi": 404.47,
-    "googl": 292.91,
-    "googlChg": 1.21,
+    "googl": 285.55,
+    "googlChg": -1.59,
     "src": "https://www.cnbc.com/quotes/GOOG"
   },
   "Q": [
@@ -1344,6 +1344,18 @@ window.GOOG_DATA={
   ],
   "compute": [
     [
+      "29 Dec 2026 (New Mexico, court halt)",
+      "New Mexico Supreme Court halted key financial transactions for Google's proposed Lea County data centre near Hobbs (Project Rancho; KOB 4 describes it as a proposed $135bn project) and related solar projects, at the request of the state Department of Justice (reported 28–29 Dec). Underlying challenge pending. Not a change to management capex guidance.",
+      "KOB 4; KRQE, 28–29 Dec 2026",
+      "https://www.kob.com/news/top-news/new-mexico-supreme-court-upholds-request-to-pause-135b-google-data-center-deal/"
+    ],
+    [
+      "28 Dec 2026 (Utah data centres, local approval)",
+      "Utah Inland Port Authority Board unanimously approved a 73-year tax incentive deal for up to 14 Google data centres near Milford, Beaver County; personal property tax rebates capped at about $6.1bn. Google has a 396 MW power agreement with Fervo. Not a change to management capex guidance.",
+      "Utah News Dispatch, 28 Dec 2026",
+      "https://utahnewsdispatch.com/2026/12/28/utah-leaders-approve-6-1b-73-year-tax-incentive-deal-with-google-to-build-up-to-14-data-centers/"
+    ],
+    [
       "18 Dec 2026 (internal TPU allocation, media)",
       "Financial Times reports co-founder Sergey Brin (no executive title) is deciding which Google teams receive TPU/AI compute allocation, with some teams approaching him directly rather than CEO Sundar Pichai. Media report, not capex guidance.",
       "Financial Times via The Inference, 18 Dec 2026",
@@ -1610,6 +1622,90 @@ window.GOOG_DATA={
   ],
   "roll": [
     [
+      "30 Dec 2026",
+      "Analysts",
+      "S&P Global consensus mean price target rose to $393.44 from $391.76 and median to $390 from $388.50; ratings unchanged at 61 analysts (43/11/7/0). FY2026 and FY2027 revenue and EPS consensus unchanged.",
+      "https://stockanalysis.com/stocks/goog/forecast/",
+      "S&P Global via stockanalysis (checked 30 Dec SGT)"
+    ],
+    [
+      "29 Dec 2026",
+      "SEC",
+      "Alphabet filed an 8-K (Item 1.05): on 24–25 Dec an attacker exploited a vulnerability involving an employee credential to enter a standalone cloud testing environment and copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Google blocked the access; it reports no signs of model tampering, insider involvement or unauthorized access to customer, user or training data, and normal operations. Investigating with law enforcement.",
+      "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+      "SEC EDGAR"
+    ],
+    [
+      "29 Dec 2026",
+      "Stock",
+      "GOOG −1.40% to $281.75, GOOGL −1.59% to $285.55 after the cybersecurity disclosure; day range GOOG $280.74–$286.20. S&P 500 −0.34%, Nasdaq −0.62%, Dow −0.05%. After-hours GOOG $280.33 (−0.50%), GOOGL $284.00 (−0.54%) per CNBC.",
+      "https://www.cnbc.com/quotes/GOOG",
+      "CNBC; stockanalysis"
+    ],
+    [
+      "29 Dec 2026",
+      "Waymo",
+      "Waymo paused ride-hailing across the Bay Area due to storms and expects to resume service on 1 Jan 2027.",
+      "https://www.nbcbayarea.com/news/local/waymo-pauses-bay-area-service-storms/4196843/",
+      "NBC Bay Area"
+    ],
+    [
+      "29 Dec 2026",
+      "Legal / antitrust",
+      "Türkiye's Competition Authority head Birol Küle said Google faces six antitrust investigations, including one into the use of news publishers' content in AI services. Google's six-year Google Play commitments in Türkiye are expected to take effect on 31 Dec 2026.",
+      "https://www.hurriyetdailynews.com/google-faces-six-antitrust-probes-in-turkiye-231131",
+      "Hürriyet Daily News"
+    ],
+    [
+      "29 Dec 2026",
+      "Legal / regulatory",
+      "Incoming House Energy and Commerce Committee Chairman Frank Pallone announced a 9 Feb 2027 hearing on AI rules with Sundar Pichai and other leading frontier AI CEOs.",
+      "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+      "House Energy and Commerce Democrats"
+    ],
+    [
+      "29 Dec 2026",
+      "Data centres",
+      "New Mexico Supreme Court granted the state Department of Justice's request to halt key financial transactions for Google's proposed data centre near Hobbs (Project Rancho) and related solar projects (reported 28–29 Dec). Both parties must respond to the state's petition by 5 Jan 2027; the underlying challenge remains pending.",
+      "https://www.kob.com/news/top-news/new-mexico-supreme-court-upholds-request-to-pause-135b-google-data-center-deal/",
+      "KOB 4; KRQE"
+    ],
+    [
+      "28 Dec 2026",
+      "Stock",
+      "GOOG −1.19% to $285.76, GOOGL −0.94% to $290.16 (day range GOOG $283.04–$287.00) as US stocks fell amid geopolitical uncertainty after US strikes on Cuba.",
+      "https://stockanalysis.com/stocks/goog/history/",
+      "stockanalysis; Reuters via CNA"
+    ],
+    [
+      "28 Dec 2026",
+      "Waymo / regulatory",
+      "PennDOT approved Waymo's deployment and driverless operation in select municipalities in Allegheny, Delaware, Montgomery and Philadelphia counties — Pennsylvania's first driverless approval. Waymo registered 75 vehicles; commercial rides require further authorization from the Pennsylvania PUC and, in Philadelphia, the Philadelphia Parking Authority. Freeways are excluded.",
+      "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/statewide/2026/waymo-meets-legal-requirements-under-act-130-to-operate-driverless-vehicles-first-application-approved-in-select-municipalities",
+      "PennDOT"
+    ],
+    [
+      "28 Dec 2026",
+      "Data centres",
+      "Utah Inland Port Authority Board unanimously approved a 73-year tax incentive deal with Google (rebates capped at about $6.1bn) for up to 14 data centres near Milford, Beaver County. Google has a 396 MW agreement with Fervo to power the campus. Local approval, not a change to Alphabet's capex guidance.",
+      "https://utahnewsdispatch.com/2026/12/28/utah-leaders-approve-6-1b-73-year-tax-incentive-deal-with-google-to-build-up-to-14-data-centers/",
+      "Utah News Dispatch"
+    ],
+    [
+      "27 Dec 2026",
+      "Gemini",
+      "Google DeepMind began rolling out safeguards on Gemini Carbon and Neon to prevent the models from being used to break widely used cryptography, and said it would make this prohibition more explicit in its Generative AI Prohibited Use Policy.",
+      "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "Google DeepMind"
+    ],
+    [
+      "27 Dec 2026",
+      "Product",
+      "Walmart and Sam's Club began rolling out Google Pay (and Apple Pay) for online and in-app purchases, with completion expected by early 2027.",
+      "https://9to5google.com/2026/12/27/walmart-adds-google-pay-in-apps-following-tap-to-pay-rollout-in-stores/",
+      "9to5Google"
+    ],
+    [
       "24 Dec 2026",
       "Stock",
       "GOOG +1.30% to $289.20, GOOGL +1.21% to $292.91 in the Christmas Eve early-close session (1:00 PM ET); day range GOOG $286.97–$289.39; after-hours GOOG $287.81 (−0.48%), GOOGL $291.73 (−0.40%). S&P 500 +0.71%, Nasdaq +0.63%, Dow +0.86%.",
@@ -1629,6 +1725,13 @@ window.GOOG_DATA={
       "Smith v. Google (W.D. Wash., filed 18 Dec by a Pierce County parent; reported 23–24 Dec): proposed class action alleging Google collected and profited from students' personal data through Gemini and school products without parental consent; seeks damages and deletion of data and models trained on it. A Minnesota companion case was also filed. Came two days after the $1bn FTC settlement.",
       "https://www.seattletimes.com/business/technology/wa-parent-sues-google-over-gemini-ai-chatbot-collecting-student-data/",
       "The Seattle Times; PPC Land"
+    ],
+    [
+      "23 Dec 2026",
+      "Legal / US v. Google remedies",
+      "Added 30 Dec: Judge Mehta's 23 Dec minute order set the schedule for the remedial syndication licence template — plaintiffs' revised template and position statement by 12 Jan 2027, Google's response by 18 Jan 2027, hearing on 21 Jan 2027 at 2:00 PM ET.",
+      "https://www.courtlistener.com/docket/18552824/united-states-of-america-v-google-llc/?order_by=desc#minute-entry-490322147",
+      "CourtListener"
     ],
     [
       "23 Dec 2026",
@@ -3545,6 +3648,46 @@ window.GOOG_DATA={
   ],
   "sources": [
     [
+      "SEC: Alphabet 8-K, 29 Dec 2026 (Item 1.05 cybersecurity incident)",
+      "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+    ],
+    [
+      "PennDOT: Waymo driverless approval, 28 Dec 2026",
+      "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/statewide/2026/waymo-meets-legal-requirements-under-act-130-to-operate-driverless-vehicles-first-application-approved-in-select-municipalities"
+    ],
+    [
+      "NBC Bay Area: Waymo pauses Bay Area service, 29 Dec 2026",
+      "https://www.nbcbayarea.com/news/local/waymo-pauses-bay-area-service-storms/4196843/"
+    ],
+    [
+      "Google DeepMind: Dedicated cryptanalysis safeguards for Gemini, 27 Dec 2026",
+      "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    ],
+    [
+      "KOB 4: New Mexico Supreme Court pauses Google data centre deal",
+      "https://www.kob.com/news/top-news/new-mexico-supreme-court-upholds-request-to-pause-135b-google-data-center-deal/"
+    ],
+    [
+      "Utah News Dispatch: Utah approves Google data centre tax incentives, 28 Dec 2026",
+      "https://utahnewsdispatch.com/2026/12/28/utah-leaders-approve-6-1b-73-year-tax-incentive-deal-with-google-to-build-up-to-14-data-centers/"
+    ],
+    [
+      "Hürriyet Daily News: Google faces six antitrust probes in Türkiye, 29 Dec 2026",
+      "https://www.hurriyetdailynews.com/google-faces-six-antitrust-probes-in-turkiye-231131"
+    ],
+    [
+      "House Energy and Commerce Democrats: 9 Feb 2027 AI hearing",
+      "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
+    ],
+    [
+      "CourtListener: US v. Google minute order, 23 Dec 2026",
+      "https://www.courtlistener.com/docket/18552824/united-states-of-america-v-google-llc/?order_by=desc#minute-entry-490322147"
+    ],
+    [
+      "Google blog: Unauthorized exfiltration from a testing environment, 29 Dec 2026",
+      "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    ],
+    [
       "CNBC: Stock market news for Dec. 7, 2026",
       "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
     ],
@@ -4463,10 +4606,22 @@ window.GOOG_DATA={
   ],
   "comingUp": [
     {
+      "date": "2026-12-31",
+      "headline": "Google Play commitments in Türkiye expected to take effect",
+      "detail": "Six-year commitments allow Turkish developers to offer their own payment systems and direct users to their websites (Hürriyet Daily News, 29 Dec 2026)",
+      "url": "https://www.hurriyetdailynews.com/google-faces-six-antitrust-probes-in-turkiye-231131"
+    },
+    {
       "date": "2027-01-01",
       "headline": "Gemini 3.8 Flash and 3.6 Flash API prices double ($0.75/$3.75 → $1.50/$7.50 per 1M tokens)",
       "detail": "Follows the 1 Dec doubling of Gemini 4 Argon/Carbon rates (Google pricing page)",
       "url": "https://ai.google.dev/gemini-api/docs/pricing"
+    },
+    {
+      "date": "2027-01-01",
+      "headline": "Waymo expects to resume Bay Area service after storm pause",
+      "detail": "Expected resumption conditional on improving weather (NBC Bay Area, 29 Dec 2026)",
+      "url": "https://www.nbcbayarea.com/news/local/waymo-pauses-bay-area-service-storms/4196843/"
     },
     {
       "date": "2027-01-05",
@@ -4481,10 +4636,34 @@ window.GOOG_DATA={
       "url": "https://www.ces.tech/schedule/waymo-keynote/"
     },
     {
+      "date": "2027-01-05",
+      "headline": "New Mexico: responses due on petition to halt Google's Lea County data centre deal",
+      "detail": "New Mexico Supreme Court halted key financial transactions; underlying challenge pending (KOB 4, reported 28–29 Dec 2026)",
+      "url": "https://www.kob.com/news/top-news/new-mexico-supreme-court-upholds-request-to-pause-135b-google-data-center-deal/"
+    },
+    {
       "date": "2027-01-07",
       "headline": "Belgian Council of State ruling on Google's appeal over the revoked Aiseau-Presles data-centre permit",
       "detail": "Wallonia halted construction 26–27 Nov 2026",
       "url": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits"
+    },
+    {
+      "date": "2027-01-12",
+      "headline": "US v. Google remedies: plaintiffs' revised syndication licence template due",
+      "detail": "With plaintiffs' position statement and the Technical Committee's statement (Judge Mehta minute order, 23 Dec 2026)",
+      "url": "https://www.courtlistener.com/docket/18552824/united-states-of-america-v-google-llc/?order_by=desc#minute-entry-490322147"
+    },
+    {
+      "date": "2027-01-18",
+      "headline": "US v. Google remedies: Google's response on the revised syndication licence template due",
+      "detail": "Judge Mehta minute order, 23 Dec 2026",
+      "url": "https://www.courtlistener.com/docket/18552824/united-states-of-america-v-google-llc/?order_by=desc#minute-entry-490322147"
+    },
+    {
+      "date": "2027-01-21",
+      "headline": "US v. Google remedies: hearing on the syndication licence template (2:00 PM ET)",
+      "detail": "Before Judge Amit Mehta, Courtroom 10 (minute order, 23 Dec 2026)",
+      "url": "https://www.courtlistener.com/docket/18552824/united-states-of-america-v-google-llc/?order_by=desc#minute-entry-490322147"
     },
     {
       "date": "2027-01-28",
@@ -4511,6 +4690,12 @@ window.GOOG_DATA={
       "url": "https://www.cpuc.ca.gov/news-and-updates/all-news/cpuc-staff-issue-proposal-penalizing-waymo-millions-for-violations"
     },
     {
+      "date": "2027-02-09",
+      "headline": "House Energy and Commerce Committee AI hearing including Sundar Pichai",
+      "detail": "Announced 29 Dec 2026 by incoming Chairman Frank Pallone; other frontier AI CEOs also listed",
+      "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
+    },
+    {
       "date": "2027-03-03",
       "headline": "UK CMA Publisher Conduct Requirement: page-level control for publishers to withhold content from Google's search AI features comes into force",
       "detail": "Paragraph 4.b, nine months after the 3 Jun 2026 notice; directory-level controls applied from 3 Dec 2026",
@@ -4531,6 +4716,60 @@ window.GOOG_DATA={
   ],
   "whatsNewThisWeek": [
     {
+      "date": "2026-12-29",
+      "headline": "Alphabet discloses cyber intrusion: attacker copied code from two Gemini models",
+      "detail": "8-K (Item 1.05): on 24–25 Dec an attacker used a vulnerability involving an employee credential to access a standalone testing environment and copy code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Google reports no signs of model tampering or access to customer, user or training data.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+    },
+    {
+      "date": "2026-12-29",
+      "headline": "GOOG −1.40% to $281.75 and GOOGL −1.59% to $285.55 after the cybersecurity disclosure",
+      "detail": "Day range GOOG $280.74–$286.20; after-hours GOOG $280.33 (−0.50%, CNBC). Mon 28 Dec: GOOG −1.19% to $285.76, GOOGL −0.94% to $290.16. Since the 24 Dec close GOOG is down 2.58%.",
+      "url": "https://www.cnbc.com/quotes/GOOG"
+    },
+    {
+      "date": "2026-12-29",
+      "headline": "Waymo pauses Bay Area service amid storms, expects to resume on 1 Jan 2027",
+      "detail": "The pause began Tuesday morning as severe weather moved through the region.",
+      "url": "https://www.nbcbayarea.com/news/local/waymo-pauses-bay-area-service-storms/4196843/"
+    },
+    {
+      "date": "2026-12-29",
+      "headline": "Türkiye's competition chief says Google faces six antitrust investigations",
+      "detail": "The probes include the use of news publishers' content in Google's AI services.",
+      "url": "https://www.hurriyetdailynews.com/google-faces-six-antitrust-probes-in-turkiye-231131"
+    },
+    {
+      "date": "2026-12-29",
+      "headline": "House panel sets 9 Feb 2027 AI hearing with Pichai and other AI CEOs",
+      "detail": "Incoming House Energy and Commerce Chairman Frank Pallone announced the hearing.",
+      "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
+    },
+    {
+      "date": "2026-12-29",
+      "headline": "New Mexico Supreme Court halts key financing for proposed Google data centre",
+      "detail": "Reported 28–29 Dec: at the state Department of Justice's request, the court halted key financial transactions for the Lea County project and related solar projects. Responses to the state's petition are due 5 Jan 2027.",
+      "url": "https://www.kob.com/news/top-news/new-mexico-supreme-court-upholds-request-to-pause-135b-google-data-center-deal/"
+    },
+    {
+      "date": "2026-12-28",
+      "headline": "Waymo wins Pennsylvania's first driverless approval for selected areas near Philadelphia and Pittsburgh",
+      "detail": "Covers select municipalities in four counties, excluding freeways. Commercial passenger service still needs approval from the Pennsylvania PUC and, in Philadelphia, the Philadelphia Parking Authority.",
+      "url": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/statewide/2026/waymo-meets-legal-requirements-under-act-130-to-operate-driverless-vehicles-first-application-approved-in-select-municipalities"
+    },
+    {
+      "date": "2026-12-28",
+      "headline": "Utah authority approves up to $6.1bn in tax incentives for up to 14 Google data centres",
+      "detail": "The 73-year deal covers a campus near Milford in Beaver County. Alphabet's management capex guidance is unchanged.",
+      "url": "https://utahnewsdispatch.com/2026/12/28/utah-leaders-approve-6-1b-73-year-tax-incentive-deal-with-google-to-build-up-to-14-data-centers/"
+    },
+    {
+      "date": "2026-12-27",
+      "headline": "Google DeepMind adds safeguards restricting Gemini's use in breaking cryptography",
+      "detail": "Safeguards are rolling out on Gemini Carbon and Neon; Google will also make the prohibition more explicit in its usage policy.",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
       "date": "2026-12-24",
       "headline": "GOOG +1.30% to $289.20 and GOOGL +1.21% to $292.91 in the Christmas Eve early close",
       "detail": "Day range GOOG $286.97–$289.39; after-hours GOOG $287.81 (−0.48%). GOOG is ~13% above its 16 Dec 52-week intraday low ($255.83). Wed 23 Dec: GOOG −0.18% to $285.50, GOOGL −0.17% to $289.42. Markets closed Fri 25 Dec; next session Mon 28 Dec.",
@@ -4550,33 +4789,15 @@ window.GOOG_DATA={
     },
     {
       "date": "2026-12-23",
+      "headline": "US v. Google: Judge Mehta sets 21 Jan 2027 hearing on the syndication licence template",
+      "detail": "Minute order of 23 Dec (added to the dashboard 30 Dec): plaintiffs file by 12 Jan 2027 and Google responds by 18 Jan 2027.",
+      "url": "https://www.courtlistener.com/docket/18552824/united-states-of-america-v-google-llc/?order_by=desc#minute-entry-490322147"
+    },
+    {
+      "date": "2026-12-23",
       "headline": "Waymo to fight CPUC staff's proposed $2.5m penalty over unaccompanied minors' rides",
       "detail": "CPUC staff (22 Dec) alleged 387 violations between Aug 2023 and Jul 2025; Waymo calls the proposed order an 'infeasible standard unsupported by the Commission's own rules' and will seek a hearing. Commissioners could vote on 4 Feb 2027.",
       "url": "https://www.kqed.org/news/12115616/waymo-to-fight-2-5-million-fine-for-allegedly-transporting-unaccompanied-minors"
-    },
-    {
-      "date": "2026-12-22",
-      "headline": "GOOG +0.05% to $286.02, holding a ~10.5% rebound from last week's 52-week low",
-      "detail": "GOOGL −0.08% to $289.92; after-hours GOOG $287.43 (+0.49% CNBC). Alphabet outperformed as the S&P 500 fell 0.42% and Nasdaq fell 1.08%, extending its recovery from the 16 Dec 52-week intraday low ($255.83) on TPU7x efficiency benchmarks and the Gemini Helium launch.",
-      "url": "https://www.cnbc.com/quotes/GOOG"
-    },
-    {
-      "date": "2026-12-22",
-      "headline": "Waymo fleet tops 7,000 robotaxis as weekly rides hit 925,000+ across 15 US cities",
-      "detail": "Year-end recap reports >7M weekly miles, >420M cumulative fully autonomous miles (>half driven in 2026), >1,200 sq mi added, and commercial footprint tripled from 5 to 15 US cities. Co-CEO Tekedra Mawakana will keynote CES on 5 Jan 2027.",
-      "url": "https://waymo.com/blog/2026/12/2026-year-in-review/"
-    },
-    {
-      "date": "2026-12-21",
-      "headline": "US v. Google remedies: Judge Mehta rules search syndication covers AI rivals",
-      "detail": "At the 21 Dec status conference, Judge Amit Mehta said his 5-year search-syndication order includes generative AI firms presenting summaries, rejecting Google's bid to exclude them. Pricing and dozens of contract terms remain in dispute.",
-      "url": "https://www.technology.org/2026/12/22/google-search-syndication-ai-rivals-summaries-judge-mehta/"
-    },
-    {
-      "date": "2026-12-21",
-      "headline": "Monness maintains Hold (PT n/a); BofA maintained Buy ($380) on 16 Dec",
-      "detail": "S&P Global consensus (61 analysts, 43/11/7/0 unchanged) stands at $391.76 mean PT (median $388.50), with FY2027 consensus rising to $638.94bn revenue / $15.47 EPS.",
-      "url": "https://stockanalysis.com/stocks/goog/forecast/"
     }
   ]
 };

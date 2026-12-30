@@ -520,7 +520,7 @@ Object.assign(window.GOOG_DATA,{
       "US v. Google (Search remedies, D.D.C., Judge Amit Mehta)",
       "US DOJ & State AGs",
       "5-year search-syndication and data-sharing remedies following monopoly judgment; dispute over whether generative AI firms qualify and syndication pricing/terms.",
-      "At the 21 Dec 2026 status conference, Judge Mehta ruled that his search-syndication order covers generative AI rivals that present summaries, rejecting Google's bid to exclude AI firms; Technical Committee suggested ephemeral 'read, answer, forget' handling. Pricing and dozens of contract terms remain in dispute and no rival can start until certified (Technology.org; Law360, 22 Dec 2026).",
+      "At the 21 Dec 2026 status conference, Judge Mehta ruled that his search-syndication order covers generative AI rivals that present summaries, rejecting Google's bid to exclude AI firms; Technical Committee suggested ephemeral 'read, answer, forget' handling. Pricing and dozens of contract terms remain in dispute and no rival can start until certified (Technology.org; Law360, 22 Dec 2026). Minute order 23 Dec 2026 (CourtListener): plaintiffs to submit the revised syndication licence template by 12 Jan 2027; Google's response by 18 Jan 2027; hearing 21 Jan 2027 at 2:00 PM ET.",
       "https://www.technology.org/2026/12/22/google-search-syndication-ai-rivals-summaries-judge-mehta/"
     ],
     [
@@ -604,7 +604,7 @@ Object.assign(window.GOOG_DATA,{
       "Turkish Competition Authority: AI Overviews / AI Mode investigation (Act 4054, Art. 6)",
       "Rekabet Kurumu (Turkey)",
       "Whether AI Overviews and AI Mode exclude or exploit news publishers and content creators (traffic, contract terms, licensing).",
-      "Formal investigation opened with interim measures (decision of 8 Oct 2026, announced 2 Nov 2026): non-discriminatory terms reflecting the economic value of publishers' content, and opt-outs independent of Search indexing.",
+      "Formal investigation opened with interim measures (decision of 8 Oct 2026, announced 2 Nov 2026): non-discriminatory terms reflecting the economic value of publishers' content, and opt-outs independent of Search indexing. 29 Dec 2026: Competition Authority head Birol Küle said Google faces six antitrust investigations in Türkiye, including one on news publishers' content in AI services; Google's Google Play commitments are expected to take effect 31 Dec 2026 (Hürriyet Daily News, 29 Dec 2026).",
       "https://www.rekabet.gov.tr/en/Guncel/investigation-launched-and-interim-measu-ac0cedbc94d6f111a671005056854155"
     ],
     [
@@ -676,6 +676,13 @@ Object.assign(window.GOOG_DATA,{
       "Self-preferencing in local search (filed Aug 2024).",
       "Pending in San José; jury trial not before 2028.",
       "https://www.kqed.org/news/12092364/google-hit-with-1-billion-eu-fine-as-us-antitrust-cases-mount"
+    ],
+    [
+      "New Mexico Department of Justice: Lea County data centre (Project Rancho)",
+      "New Mexico Department of Justice",
+      "The state alleges county officials broke the law by approving the development package for Google's proposed data centre near Hobbs behind closed doors.",
+      "Reported 28–29 Dec 2026: New Mexico Supreme Court halted key financial transactions for the data centre and related solar projects. Responses to the state's petition are due 5 Jan 2027; underlying challenge pending.",
+      "https://www.kob.com/news/top-news/new-mexico-supreme-court-upholds-request-to-pause-135b-google-data-center-deal/"
     ]
   ],
   "waymo": {
@@ -775,6 +782,18 @@ Object.assign(window.GOOG_DATA,{
         "CPUC staff proposed a $2.5m penalty (22 Dec 2026) for 387 alleged violations of rules barring unaccompanied minors in driverless cars (355 trips via accounts opened by minors, 32 accounts; Aug 2023–Jul 2025), plus corrective policies and three years of compliance reports. Waymo disputes it and will seek a hearing; proposal on the CPUC's 4 Feb 2027 voting meeting agenda.",
         "CPUC, 22 Dec 2026; KQED, 23 Dec 2026",
         "https://www.cpuc.ca.gov/news-and-updates/all-news/cpuc-staff-issue-proposal-penalizing-waymo-millions-for-violations"
+      ],
+      [
+        "Pennsylvania driverless approval",
+        "PennDOT approved Waymo deployment and driverless operation (28 Dec 2026) in select municipalities in Allegheny, Delaware, Montgomery and Philadelphia counties; first driverless approval in Pennsylvania. 75 registered vehicles; freeways excluded. Commercial rides still need Pennsylvania PUC authorization and, in Philadelphia, Philadelphia Parking Authority authorization; PUC review is anticipated to take several months.",
+        "PennDOT, 28 Dec 2026",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/statewide/2026/waymo-meets-legal-requirements-under-act-130-to-operate-driverless-vehicles-first-application-approved-in-select-municipalities"
+      ],
+      [
+        "Bay Area storm pause",
+        "Waymo paused ride-hailing across the Bay Area on the morning of 29 Dec 2026 due to storms and expects to resume on 1 Jan 2027.",
+        "NBC Bay Area, 29 Dec 2026",
+        "https://www.nbcbayarea.com/news/local/waymo-pauses-bay-area-service-storms/4196843/"
       ]
     ],
     "rides": [
@@ -880,28 +899,28 @@ Object.assign(window.GOOG_DATA,{
     "b": 11,
     "h": 7,
     "s": 0,
-    "mean": 391.76,
+    "mean": 393.44,
     "src": "https://stockanalysis.com/stocks/goog/forecast/",
-    "asof": "Dec 2026 (S&P Global, 61 analysts, 43/11/7/0 unchanged; mean $391.76 / low $300 / median $388.50 / high $500 on the GOOG forecast page checked 26 Dec 2026 SGT; unchanged from 23 Dec)",
+    "asof": "Dec 2026 (S&P Global, 61 analysts, 43/11/7/0 unchanged; mean $393.44 / low $300 / median $390 / high $500 on the GOOG forecast page checked 30 Dec 2026 SGT; mean was $391.76 and median $388.50 on 26 Dec)",
     "range": [
       [
         "High",
-        "$500 (+72.9%)"
+        "$500 (+77.5%)"
       ],
       [
         "Mean",
-        "$391.76 (+35.5%)"
+        "$393.44 (+39.6%)"
       ],
       [
         "Median",
-        "$388.50 (+34.3%)"
+        "$390 (+38.4%)"
       ],
       [
         "Low",
-        "$300 (+3.7%)"
+        "$300 (+6.5%)"
       ]
     ],
-    "rangeAsof": "checked 26 Dec 2026; upside vs GOOG $289.20 (24 Dec close)"
+    "rangeAsof": "checked 30 Dec 2026; upside vs GOOG $281.75 (29 Dec close)"
   },
   "est": [
     [
@@ -949,7 +968,7 @@ Object.assign(window.GOOG_DATA,{
     [
       "FY2026 revenue / EPS (consensus)",
       "$499.61bn (+24.02% y/y; was $499.62bn) / EPS $12.87 (+19.05% y/y; non-GAAP adjusted per page). EPS basis/sample has shifted historically (equity-stake gains/losses distort EPS)",
-      "S&P Global via stockanalysis (GOOG), checked 26 Dec 2026 SGT; unchanged from 23 Dec)",
+      "S&P Global via stockanalysis (GOOG), checked 30 Dec 2026 SGT; unchanged from 26 Dec)",
       "https://stockanalysis.com/stocks/goog/forecast/"
     ],
     [
@@ -967,7 +986,7 @@ Object.assign(window.GOOG_DATA,{
     [
       "FY2027 revenue / EPS (consensus)",
       "$638.94bn (+27.89% y/y; was $638.31bn) / $15.47 (+20.18% y/y; was $15.41) (summary figures; detailed FY2027 table paywalled).",
-      "S&P Global via stockanalysis (GOOG), checked 26 Dec 2026 SGT; unchanged from 23 Dec)",
+      "S&P Global via stockanalysis (GOOG), checked 30 Dec 2026 SGT; unchanged from 26 Dec)",
       "https://stockanalysis.com/stocks/goog/forecast/"
     ],
     [
@@ -1125,6 +1144,20 @@ Object.assign(window.GOOG_DATA,{
       "https://www.cnbc.com/2026/09/01/waymo-and-zoox-expand-into-more-us-markets-as-robotaxi-race-heats-up.html"
     ],
     [
+      "31 Dec 2026",
+      "",
+      "Google Play commitments in Türkiye expected to take effect",
+      "Expected (Hürriyet Daily News, 29 Dec 2026)",
+      "https://www.hurriyetdailynews.com/google-faces-six-antitrust-probes-in-turkiye-231131"
+    ],
+    [
+      "1 Jan 2027",
+      "",
+      "Waymo expected to resume Bay Area service after storm pause",
+      "Expected (NBC Bay Area, 29 Dec 2026)",
+      "https://www.nbcbayarea.com/news/local/waymo-pauses-bay-area-service-storms/4196843/"
+    ],
+    [
       "5 Jan 2027",
       "",
       "Anthropic next lock-up release (up to ~303m more shares)",
@@ -1139,6 +1172,34 @@ Object.assign(window.GOOG_DATA,{
       "https://www.ces.tech/schedule/waymo-keynote/"
     ],
     [
+      "5 Jan 2027",
+      "",
+      "New Mexico Supreme Court: responses due on petition over Google's Lea County data centre",
+      "Scheduled (KOB 4)",
+      "https://www.kob.com/news/top-news/new-mexico-supreme-court-upholds-request-to-pause-135b-google-data-center-deal/"
+    ],
+    [
+      "12 Jan 2027",
+      "",
+      "US v. Google (Search remedies, D.D.C.): plaintiffs' revised syndication licence template",
+      "Scheduled (minute order 23 Dec 2026)",
+      "https://www.courtlistener.com/docket/18552824/united-states-of-america-v-google-llc/?order_by=desc#minute-entry-490322147"
+    ],
+    [
+      "18 Jan 2027",
+      "",
+      "US v. Google (Search remedies, D.D.C.): Google's response on syndication licence template",
+      "Scheduled (minute order 23 Dec 2026)",
+      "https://www.courtlistener.com/docket/18552824/united-states-of-america-v-google-llc/?order_by=desc#minute-entry-490322147"
+    ],
+    [
+      "21 Jan 2027",
+      "2:00 PM ET",
+      "US v. Google (Search remedies, D.D.C.): hearing on syndication licence template",
+      "Scheduled (minute order 23 Dec 2026)",
+      "https://www.courtlistener.com/docket/18552824/united-states-of-america-v-google-llc/?order_by=desc#minute-entry-490322147"
+    ],
+    [
       "28 Jan 2027",
       "",
       "Search appeal oral argument (D.C. Cir., Nos. 26-5023/5047/5049)",
@@ -1151,6 +1212,13 @@ Object.assign(window.GOOG_DATA,{
       "Q4 2026 results and call: FY2027 capex details promised by CFO",
       "Estimated after market close (S&P Global / stockanalysis); FY2027 capex guide promised by CFO",
       "https://www.fool.com/earnings/call-transcripts/2026/10/29/alphabet-googl-q3-2026-earnings-call-transcript/"
+    ],
+    [
+      "9 Feb 2027",
+      "",
+      "House Energy and Commerce Committee AI hearing including Sundar Pichai",
+      "Scheduled (House Energy and Commerce Democrats, 29 Dec 2026)",
+      "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
     ],
     [
       "3 Mar 2027",
@@ -1189,18 +1257,18 @@ Object.assign(window.GOOG_DATA,{
     ]
   ],
   "val": {
-    "mcap": 3580000000000,
-    "ev": 3480000000000,
-    "px0": 289.2,
+    "mcap": 3490000000000,
+    "ev": 3390000000000,
+    "px0": 281.75,
     "ttmFcf": null,
     "netcash": 114770000000,
-    "fpe": "20.53",
-    "pe": "15.12",
-    "evebitda": "18.78",
-    "pfcf": "181.31",
+    "fpe": "20.44",
+    "pe": "14.73",
+    "evebitda": "18.29",
+    "pfcf": "176.70",
     "netLbl": "Net cash (30 Sep 2026, S&P Global)",
     "netTxt": "$114.8bn ($265.1bn cash & securities − $150.3bn debt; after the €6.0bn notes settled 5 Nov and HKD/SGD bonds settled 19 Nov (C$6.0bn notes priced 19 Nov, settled 24 Nov per 8-K; final 424B2 filed 23 Nov), gross debt higher — net figure above is 30 Sep 10-Q basis)",
-    "asof": "S&P Global via stockanalysis (GOOG) statistics, checked 26 Dec 2026 SGT on the 24 Dec close $289.20 (fwd P/E 20.53, was 20.75; P/E 15.12, was 14.96; market cap $3.58tn, was $3.55tn; EV $3.48tn, was $3.45tn; EV/EBITDA 18.78, was 18.58; P/FCF 181.31, was 179.43)",
+    "asof": "S&P Global via stockanalysis (GOOG) statistics, checked 30 Dec 2026 SGT on the 29 Dec close $281.75 (fwd P/E 20.44, was 20.53; P/E 14.73, was 15.12; market cap $3.49tn, was $3.58tn; EV $3.39tn, was $3.48tn; EV/EBITDA 18.29, was 18.78; P/FCF 176.70, was 181.31)",
     "src": "https://stockanalysis.com/stocks/goog/statistics/"
   }
 });
