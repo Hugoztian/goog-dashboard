@@ -235,6 +235,14 @@ Object.assign(window.GOOG_DATA,{
   ],
   "quotes": [
     [
+      "Sundar Pichai",
+      "CEO, Alphabet and Google",
+      "1 Jan 2027",
+      "If they are building content that is high-quality and people like it, I expect us to reflect that in our products.",
+      "Decoder with Nilay Patel clip 'Google CEO responds to Google Zero', uploaded 1 Jan 2027",
+      "https://www.youtube.com/watch?v=o-nnfLaXQfI"
+    ],
+    [
       "Koray Kavukcuoglu",
       "SVP, Google DeepMind and Chief AI Architect, Google",
       "18 Dec 2026",
@@ -520,7 +528,7 @@ Object.assign(window.GOOG_DATA,{
       "US v. Google (Search remedies, D.D.C., Judge Amit Mehta)",
       "US DOJ & State AGs",
       "5-year search-syndication and data-sharing remedies following monopoly judgment; dispute over whether generative AI firms qualify and syndication pricing/terms.",
-      "At the 21 Dec 2026 status conference, Judge Mehta ruled that his search-syndication order covers generative AI rivals that present summaries, rejecting Google's bid to exclude AI firms; Technical Committee suggested ephemeral 'read, answer, forget' handling. Pricing and dozens of contract terms remain in dispute and no rival can start until certified (Technology.org; Law360, 22 Dec 2026). Minute order 23 Dec 2026 (CourtListener): plaintiffs to submit the revised syndication licence template by 12 Jan 2027; Google's response by 18 Jan 2027; hearing 21 Jan 2027 at 2:00 PM ET.",
+      "At the 21 Dec 2026 status conference, Judge Mehta ruled that his search-syndication order covers generative AI rivals that present summaries, rejecting Google's bid to exclude AI firms; Technical Committee suggested ephemeral 'read, answer, forget' handling. Pricing and dozens of contract terms remain in dispute and no rival can start until certified (Technology.org; Law360, 22 Dec 2026). Minute order 23 Dec 2026 (CourtListener): plaintiffs to submit the revised syndication licence template by 12 Jan 2027; Google's response by 18 Jan 2027; hearing 21 Jan 2027 at 2:00 PM ET. Earlier 22 Dec 2026 minute order (CourtListener; added 2 Jan 2027): Google may respond to DuckDuckGo's amicus brief by 8 Jan 2027. No new docket entries since 23 Dec as of 2 Jan 2027; hearing on 21 Jan 2027 remains scheduled.",
       "https://www.technology.org/2026/12/22/google-search-syndication-ai-rivals-summaries-judge-mehta/"
     ],
     [
@@ -683,6 +691,27 @@ Object.assign(window.GOOG_DATA,{
       "The state alleges county officials broke the law by approving the development package for Google's proposed data centre near Hobbs behind closed doors.",
       "Reported 28–29 Dec 2026: New Mexico Supreme Court halted key financial transactions for the data centre and related solar projects. Responses to the state's petition are due 5 Jan 2027; underlying challenge pending.",
       "https://www.kob.com/news/top-news/new-mexico-supreme-court-upholds-request-to-pause-135b-google-data-center-deal/"
+    ],
+    [
+      "California Assembly Bill 1709: youth social media restrictions",
+      "Google, Meta, TikTok and the State of California",
+      "California law restricts 'psychologically exploitative features' for children, such as personalised recommendations and autoplay, and requires deletion of children's accounts with those features.",
+      "30 Dec 2026: US District Judge Edward Davila denied the companies' motions for a preliminary injunction, allowing the law to take effect 1 Jan 2027. Google said it will appeal.",
+      "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok"
+    ],
+    [
+      "India NPCI: 30% cap on third-party apps' share of UPI transactions",
+      "National Payments Corporation of India",
+      "Limits each third-party app to 30% of UPI transactions; Google Pay had 31.7% in November 2026.",
+      "31 Dec 2026: NPCI deferred the compliance deadline by one year, to 31 Dec 2027; previously due to take effect 1 Jan 2027.",
+      "https://indianexpress.com/article/business/phonepe-google-pay-get-more-time-as-npci-defers-30-cap-on-upi-market-share-to-dec-2027-11028788/"
+    ],
+    [
+      "New York RAISE Act: frontier AI safety",
+      "New York State (DIGIT)",
+      "Frontier AI developers operating in New York must register with the state and meet safety, transparency and reporting requirements, including reporting critical safety incidents within 72 hours.",
+      "Took effect 1 Jan 2027; New York lists Google LLC among the large frontier AI developers that have registered.",
+      "https://www.governor.ny.gov/news/governor-hochul-holds-ai-developers-accountable-new-yorks-nation-leading-raise-act-now-effect"
     ]
   ],
   "waymo": {
@@ -790,10 +819,10 @@ Object.assign(window.GOOG_DATA,{
         "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/statewide/2026/waymo-meets-legal-requirements-under-act-130-to-operate-driverless-vehicles-first-application-approved-in-select-municipalities"
       ],
       [
-        "Bay Area storm pause",
-        "Waymo paused ride-hailing across the Bay Area on the morning of 29 Dec 2026 due to storms and expects to resume on 1 Jan 2027.",
-        "NBC Bay Area, 29 Dec 2026",
-        "https://www.nbcbayarea.com/news/local/waymo-pauses-bay-area-service-storms/4196843/"
+        "California storm pauses",
+        "Waymo paused ride-hailing across the Bay Area on 29 Dec 2026 due to storms. It began gradually restoring Bay Area rides on the evening of 31 Dec, ahead of the expected 1 Jan 2027 restart (EVXL, citing San Francisco Chronicle). Waymo also paused Los Angeles service on 30 Dec (NBC Los Angeles) and San Diego service on 31 Dec (NBC 7 San Diego); no confirmed restart for those two markets found as of 2 Jan 2027.",
+        "NBC Bay Area, 29 Dec 2026; NBC Los Angeles, 30 Dec 2026; NBC 7 San Diego, 31 Dec 2026; EVXL, 1 Jan 2027",
+        "https://evxl.co/2027/01/01/waymo-bay-area-restart-new-years-eve-san-diego-pause/"
       ]
     ],
     "rides": [
@@ -901,26 +930,26 @@ Object.assign(window.GOOG_DATA,{
     "s": 0,
     "mean": 393.44,
     "src": "https://stockanalysis.com/stocks/goog/forecast/",
-    "asof": "Dec 2026 (S&P Global, 61 analysts, 43/11/7/0 unchanged; mean $393.44 / low $300 / median $390 / high $500 on the GOOG forecast page checked 30 Dec 2026 SGT; mean was $391.76 and median $388.50 on 26 Dec)",
+    "asof": "Dec 2026 (S&P Global, 61 analysts, 43/11/7/0 unchanged; mean $393.44 / low $300 / median $390 / high $500 on the GOOG forecast page checked 2 Jan 2027 SGT; unchanged from 30 Dec)",
     "range": [
       [
         "High",
-        "$500 (+77.5%)"
+        "$500 (+80.1%)"
       ],
       [
         "Mean",
-        "$393.44 (+39.6%)"
+        "$393.44 (+41.7%)"
       ],
       [
         "Median",
-        "$390 (+38.4%)"
+        "$390 (+40.4%)"
       ],
       [
         "Low",
-        "$300 (+6.5%)"
+        "$300 (+8.0%)"
       ]
     ],
-    "rangeAsof": "checked 30 Dec 2026; upside vs GOOG $281.75 (29 Dec close)"
+    "rangeAsof": "checked 2 Jan 2027; upside vs GOOG $277.68 (31 Dec 2026 close)"
   },
   "est": [
     [
@@ -967,8 +996,8 @@ Object.assign(window.GOOG_DATA,{
     ],
     [
       "FY2026 revenue / EPS (consensus)",
-      "$499.61bn (+24.02% y/y; was $499.62bn) / EPS $12.87 (+19.05% y/y; non-GAAP adjusted per page). EPS basis/sample has shifted historically (equity-stake gains/losses distort EPS)",
-      "S&P Global via stockanalysis (GOOG), checked 30 Dec 2026 SGT; unchanged from 26 Dec)",
+      "$499.62bn (+24.03% y/y; was $499.61bn) / EPS $12.63 (+16.86% y/y; was $12.87; non-GAAP adjusted per page). EPS basis/sample has shifted historically (equity-stake gains/losses distort EPS)",
+      "S&P Global via stockanalysis (GOOG), checked 2 Jan 2027 SGT; compared with 30 Dec 2026",
       "https://stockanalysis.com/stocks/goog/forecast/"
     ],
     [
@@ -985,8 +1014,8 @@ Object.assign(window.GOOG_DATA,{
     ],
     [
       "FY2027 revenue / EPS (consensus)",
-      "$638.94bn (+27.89% y/y; was $638.31bn) / $15.47 (+20.18% y/y; was $15.41) (summary figures; detailed FY2027 table paywalled).",
-      "S&P Global via stockanalysis (GOOG), checked 30 Dec 2026 SGT; unchanged from 26 Dec)",
+      "$639.85bn (+28.07% y/y; was $638.94bn) / $15.49 (+22.63% y/y; was $15.47) (summary figures; detailed FY2027 table paywalled).",
+      "S&P Global via stockanalysis (GOOG), checked 2 Jan 2027 SGT; compared with 30 Dec 2026",
       "https://stockanalysis.com/stocks/goog/forecast/"
     ],
     [
@@ -1147,15 +1176,15 @@ Object.assign(window.GOOG_DATA,{
       "31 Dec 2026",
       "",
       "Google Play commitments in Türkiye expected to take effect",
-      "Expected (Hürriyet Daily News, 29 Dec 2026)",
+      "Date passed; implementation not independently confirmed (expected per Hürriyet Daily News, 29 Dec 2026)",
       "https://www.hurriyetdailynews.com/google-faces-six-antitrust-probes-in-turkiye-231131"
     ],
     [
       "1 Jan 2027",
       "",
       "Waymo expected to resume Bay Area service after storm pause",
-      "Expected (NBC Bay Area, 29 Dec 2026)",
-      "https://www.nbcbayarea.com/news/local/waymo-pauses-bay-area-service-storms/4196843/"
+      "Waymo began gradually restoring Bay Area rides on the evening of 31 Dec 2026 (EVXL, citing San Francisco Chronicle, 1 Jan 2027)",
+      "https://evxl.co/2027/01/01/waymo-bay-area-restart-new-years-eve-san-diego-pause/"
     ],
     [
       "5 Jan 2027",
@@ -1177,6 +1206,20 @@ Object.assign(window.GOOG_DATA,{
       "New Mexico Supreme Court: responses due on petition over Google's Lea County data centre",
       "Scheduled (KOB 4)",
       "https://www.kob.com/news/top-news/new-mexico-supreme-court-upholds-request-to-pause-135b-google-data-center-deal/"
+    ],
+    [
+      "5 Jan 2027",
+      "",
+      "Updated Google Generative AI Prohibited Use Policy takes effect",
+      "Scheduled (Notebookcheck, 28 Dec 2026)",
+      "https://www.notebookcheck.net/Google-Gemini-rules-get-stricter-on-January-5-What-changes.1489713.0.html"
+    ],
+    [
+      "8 Jan 2027",
+      "",
+      "US v. Google: optional deadline for Google to respond to DuckDuckGo amicus brief",
+      "Scheduled (minute order 22 Dec 2026); optional response",
+      "https://www.courtlistener.com/docket/18552824/united-states-of-america-v-google-llc/?order_by=desc#minute-entry-490080833"
     ],
     [
       "12 Jan 2027",
@@ -1205,6 +1248,13 @@ Object.assign(window.GOOG_DATA,{
       "Search appeal oral argument (D.C. Cir., Nos. 26-5023/5047/5049)",
       "Scheduled (Gordon Haskett 20 Nov; Law360 23 Nov reports January arguments)",
       "https://gordonhaskett.com/research/pc/legal"
+    ],
+    [
+      "31 Jan 2027",
+      "",
+      "Google to remove Camera Coach AI feature from Pixel 10 and Pixel 11",
+      "Scheduled (The Verge, 30 Dec 2026)",
+      "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
     ],
     [
       "3 Feb 2027 (est.)",
@@ -1242,6 +1292,13 @@ Object.assign(window.GOOG_DATA,{
       "https://www.mlex.com/mlex/antitrust/articles/2552609/google-adtech-monopoly-trial-in-new-york-pushed-to-oct-25-2027"
     ],
     [
+      "31 Dec 2027",
+      "",
+      "India: deferred deadline for the 30% UPI market-share cap affecting Google Pay",
+      "Scheduled (The Indian Express, 31 Dec 2026)",
+      "https://indianexpress.com/article/business/phonepe-google-pay-get-more-time-as-npci-defers-30-cap-on-upi-market-share-to-dec-2027-11028788/"
+    ],
+    [
       "n/a",
       "",
       "Ad-tech final judgment entry (E.D. Va.)",
@@ -1257,18 +1314,18 @@ Object.assign(window.GOOG_DATA,{
     ]
   ],
   "val": {
-    "mcap": 3490000000000,
-    "ev": 3390000000000,
-    "px0": 281.75,
+    "mcap": 3440000000000,
+    "ev": 3340000000000,
+    "px0": 277.68,
     "ttmFcf": null,
     "netcash": 114770000000,
-    "fpe": "20.44",
-    "pe": "14.73",
-    "evebitda": "18.29",
-    "pfcf": "176.70",
+    "fpe": "19.71",
+    "pe": "14.52",
+    "evebitda": "18.01",
+    "pfcf": "174.09",
     "netLbl": "Net cash (30 Sep 2026, S&P Global)",
     "netTxt": "$114.8bn ($265.1bn cash & securities − $150.3bn debt; after the €6.0bn notes settled 5 Nov and HKD/SGD bonds settled 19 Nov (C$6.0bn notes priced 19 Nov, settled 24 Nov per 8-K; final 424B2 filed 23 Nov), gross debt higher — net figure above is 30 Sep 10-Q basis)",
-    "asof": "S&P Global via stockanalysis (GOOG) statistics, checked 30 Dec 2026 SGT on the 29 Dec close $281.75 (fwd P/E 20.44, was 20.53; P/E 14.73, was 15.12; market cap $3.49tn, was $3.58tn; EV $3.39tn, was $3.48tn; EV/EBITDA 18.29, was 18.78; P/FCF 176.70, was 181.31)",
+    "asof": "S&P Global via stockanalysis (GOOG) statistics, checked 2 Jan 2027 SGT on the 31 Dec 2026 close $277.68 (fwd P/E 19.71, was 20.44; P/E 14.52, was 14.73; market cap $3.44tn, was $3.49tn; EV $3.34tn, was $3.39tn; EV/EBITDA 18.01, was 18.29; P/FCF 174.09, was 176.70)",
     "src": "https://stockanalysis.com/stocks/goog/statistics/"
   }
 });
